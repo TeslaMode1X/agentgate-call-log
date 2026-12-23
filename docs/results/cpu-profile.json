@@ -1,0 +1,62 @@
+{
+  "initial": {
+    "totalMs": 7487,
+    "functions": [
+      {
+        "selfMs": 5951,
+        "sharePercent": 79,
+        "code": "(e){return new Date(e).toLocaleString(`en-GB`,{day:`2-digit`,month:`short`,hour:`2-digit`,"
+      },
+      {
+        "selfMs": 154,
+        "sharePercent": 2,
+        "code": "(e,t,n,r){switch(t){case`div`:case`span`:case`svg`:case`path`:case`a`:case`g`:case`p`:case"
+      },
+      {
+        "selfMs": 114,
+        "sharePercent": 2,
+        "code": "(e,t,n){try{var r=e.stateNode;eb(r,e.type,n,t),r[gn]=t}catch(t){l3(e,e.return,t)}}function"
+      },
+      {
+        "selfMs": 84,
+        "sharePercent": 1,
+        "code": "(e){return e.toLocaleString(`en-US`)}function Ny(e,t){return t===0?`—`:`${(e/t*100).toFixe"
+      },
+      {
+        "selfMs": 76,
+        "sharePercent": 1,
+        "code": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r"
+      }
+    ]
+  },
+  "optimized": {
+    "totalMs": 114,
+    "functions": [
+      {
+        "selfMs": 22,
+        "sharePercent": 19,
+        "code": "var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.get"
+      },
+      {
+        "selfMs": 18,
+        "sharePercent": 16,
+        "code": "()=>{if(p&&e&&m)return;let t=e&&!p?ie(a===`vertical`?e.scrollTop:e.scrollLeft):is({cachedB"
+      },
+      {
+        "selfMs": 7,
+        "sharePercent": 6,
+        "code": "(e,t)=>{let i=r(ca),a=n(),o=a<.72?`allow`:a<.86?`confirm`:`block`,s=o===`allow`?null:o===`"
+      },
+      {
+        "selfMs": 6,
+        "sharePercent": 5,
+        "code": "(e,{key:t,direction:n}){let r=n===`asc`?1:-1;return e.toSorted((e,n)=>e[t]<n[t]?-r:e[t]>n["
+      },
+      {
+        "selfMs": 4,
+        "sharePercent": 3,
+        "code": "(e){let t={allow:0,confirm:0,block:0};for(let n of e)t[n.verdict]+=1;let n=e.map(e=>e.late"
+      }
+    ]
+  }
+}

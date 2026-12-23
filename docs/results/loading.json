@@ -1,0 +1,44 @@
+{
+  "initial": {
+    "realLoad": {
+      "firstPaint": 548,
+      "tableShown": 2103
+    },
+    "lighthouse": {
+      "version": "13.9.1",
+      "runs": 3,
+      "score": 70,
+      "firstContentfulPaint": 201,
+      "largestContentfulPaint": 578,
+      "totalBlockingTime": 3059,
+      "speedIndex": 677
+    },
+    "startScripts": {
+      "files": 1,
+      "gzipKb": 372,
+      "rawKb": 1227,
+      "unusedKb": 1022
+    }
+  },
+  "optimized": {
+    "realLoad": {
+      "firstPaint": 256,
+      "tableShown": 311
+    },
+    "lighthouse": {
+      "version": "13.9.1",
+      "runs": 3,
+      "score": 100,
+      "firstContentfulPaint": 201,
+      "largestContentfulPaint": 366,
+      "totalBlockingTime": 0,
+      "speedIndex": 223
+    },
+    "startScripts": {
+      "files": 1,
+      "gzipKb": 91,
+      "rawKb": 288,
+      "unusedKb": 193
+    }
+  }
+}

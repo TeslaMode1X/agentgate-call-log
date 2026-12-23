@@ -1,0 +1,232 @@
+{
+  "experiment": "scaling",
+  "chrome": "Chrome/159.0.8154.112",
+  "cpuSlowdown": 2,
+  "runs": 3,
+  "results": [
+    {
+      "variant": "initial",
+      "rows": 1000,
+      "metrics": {
+        "tableShown": {
+          "median": 567.3,
+          "min": 563.4,
+          "max": 611.8
+        },
+        "blocking": {
+          "median": 333,
+          "min": 324,
+          "max": 334
+        },
+        "domNodes": {
+          "median": 15091,
+          "min": 15091,
+          "max": 15091
+        },
+        "idleCpu": {
+          "median": 14.1,
+          "min": 14.1,
+          "max": 14.8
+        },
+        "select": {
+          "median": 139.2,
+          "min": 130.2,
+          "max": 142.5
+        },
+        "flag": {
+          "median": 124,
+          "min": 118.5,
+          "max": 124.9
+        },
+        "sort": {
+          "median": 278.3,
+          "min": 273.6,
+          "max": 291.5
+        },
+        "typing": {
+          "median": 124.2,
+          "min": 123.1,
+          "max": 126.8
+        },
+        "scrollWorstFrame": {
+          "median": 116.7,
+          "min": 100,
+          "max": 116.7
+        },
+        "heapMb": {
+          "median": 12,
+          "min": 12,
+          "max": 12
+        }
+      }
+    },
+    {
+      "variant": "optimized",
+      "rows": 1000,
+      "metrics": {
+        "tableShown": {
+          "median": 147.8,
+          "min": 137.1,
+          "max": 151
+        },
+        "blocking": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "domNodes": {
+          "median": 364,
+          "min": 364,
+          "max": 364
+        },
+        "idleCpu": {
+          "median": 0.3,
+          "min": 0.2,
+          "max": 0.4
+        },
+        "select": {
+          "median": 16.8,
+          "min": 13.4,
+          "max": 17.1
+        },
+        "flag": {
+          "median": 11.5,
+          "min": 11.2,
+          "max": 12
+        },
+        "sort": {
+          "median": 13.1,
+          "min": 11.5,
+          "max": 13.4
+        },
+        "typing": {
+          "median": 9.8,
+          "min": 9.1,
+          "max": 10.6
+        },
+        "scrollWorstFrame": {
+          "median": 16.8,
+          "min": 16.7,
+          "max": 16.8
+        },
+        "heapMb": {
+          "median": 2.8,
+          "min": 2.8,
+          "max": 2.8
+        }
+      }
+    },
+    {
+      "variant": "initial",
+      "rows": 2000,
+      "metrics": {
+        "tableShown": {
+          "median": 916.1,
+          "min": 897.7,
+          "max": 966.4
+        },
+        "blocking": {
+          "median": 655,
+          "min": 654,
+          "max": 686
+        },
+        "domNodes": {
+          "median": 30091,
+          "min": 30091,
+          "max": 30091
+        },
+        "idleCpu": {
+          "median": 27.9,
+          "min": 27.1,
+          "max": 28.9
+        },
+        "select": {
+          "median": 272.9,
+          "min": 250.5,
+          "max": 274.4
+        },
+        "flag": {
+          "median": 265.2,
+          "min": 237.1,
+          "max": 271
+        },
+        "sort": {
+          "median": 744.3,
+          "min": 607,
+          "max": 754
+        },
+        "typing": {
+          "median": 236.9,
+          "min": 229,
+          "max": 268.8
+        },
+        "scrollWorstFrame": {
+          "median": 266.7,
+          "min": 250,
+          "max": 300
+        },
+        "heapMb": {
+          "median": 18.8,
+          "min": 18.6,
+          "max": 18.8
+        }
+      }
+    },
+    {
+      "variant": "optimized",
+      "rows": 2000,
+      "metrics": {
+        "tableShown": {
+          "median": 141.6,
+          "min": 141.4,
+          "max": 162.3
+        },
+        "blocking": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "domNodes": {
+          "median": 364,
+          "min": 364,
+          "max": 364
+        },
+        "idleCpu": {
+          "median": 0.2,
+          "min": 0.2,
+          "max": 0.2
+        },
+        "select": {
+          "median": 18.8,
+          "min": 8.2,
+          "max": 20
+        },
+        "flag": {
+          "median": 11.8,
+          "min": 10.5,
+          "max": 12.3
+        },
+        "sort": {
+          "median": 12.4,
+          "min": 11.9,
+          "max": 12.7
+        },
+        "typing": {
+          "median": 10.3,
+          "min": 9.8,
+          "max": 10.4
+        },
+        "scrollWorstFrame": {
+          "median": 16.8,
+          "min": 16.8,
+          "max": 16.8
+        },
+        "heapMb": {
+          "median": 3,
+          "min": 2.9,
+          "max": 3
+        }
+      }
+    }
+  ]
+}

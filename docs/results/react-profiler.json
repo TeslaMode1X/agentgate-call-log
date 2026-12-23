@@ -1,0 +1,180 @@
+{
+  "initial": {
+    "Select a row": {
+      "updatedBy": [
+        "CallLogPage"
+      ],
+      "renderMs": 225.9,
+      "components": 5005,
+      "rendered": {
+        "Toolbar": 1,
+        "StatsPanel": 1,
+        "CallRow": 5000,
+        "CallTable": 1,
+        "CallDetails": 1,
+        "CallLogPage": 1
+      }
+    },
+    "Flag a row": {
+      "updatedBy": [
+        "App"
+      ],
+      "renderMs": 225.5,
+      "components": 5018,
+      "rendered": {
+        "Link": 3,
+        "NavLink": 3,
+        "Header": 1,
+        "Toolbar": 1,
+        "StatsPanel": 1,
+        "CallRow": 5000,
+        "CallTable": 1,
+        "CallDetails": 1,
+        "CallLogPage": 1,
+        "RouteId.Provider": 1,
+        "IsDataRoute.Provider": 1,
+        "Route.Provider": 1,
+        "RenderedRoute": 1,
+        "Routes": 1,
+        "App": 1
+      }
+    },
+    "Type one character": {
+      "updatedBy": [
+        "CallLogPage"
+      ],
+      "renderMs": 227.7,
+      "components": 5005,
+      "rendered": {
+        "Toolbar": 1,
+        "StatsPanel": 1,
+        "CallRow": 5000,
+        "CallTable": 1,
+        "CallDetails": 1,
+        "CallLogPage": 1
+      }
+    },
+    "Sort by latency": {
+      "updatedBy": [
+        "CallLogPage"
+      ],
+      "renderMs": 235.1,
+      "components": 5005,
+      "rendered": {
+        "Toolbar": 1,
+        "StatsPanel": 1,
+        "CallRow": 5000,
+        "CallTable": 1,
+        "CallDetails": 1,
+        "CallLogPage": 1
+      }
+    },
+    "Clock tick, no user action": {
+      "updatedBy": [
+        "App"
+      ],
+      "renderMs": 259.4,
+      "components": 5018,
+      "rendered": {
+        "Link": 3,
+        "NavLink": 3,
+        "Header": 1,
+        "Toolbar": 1,
+        "StatsPanel": 1,
+        "CallRow": 5000,
+        "CallTable": 1,
+        "CallDetails": 1,
+        "CallLogPage": 1,
+        "RouteId.Provider": 1,
+        "IsDataRoute.Provider": 1,
+        "Route.Provider": 1,
+        "RenderedRoute": 1,
+        "Routes": 1,
+        "App": 1
+      }
+    }
+  },
+  "optimized": {
+    "Select a row": {
+      "updatedBy": [
+        "CallLogPage"
+      ],
+      "renderMs": 0.7,
+      "components": 23,
+      "rendered": {
+        "VirtualRow": 17,
+        "CallRow": 1,
+        "Fragment": 1,
+        "List": 1,
+        "CallTable": 1,
+        "CallDetails": 1,
+        "CallLogPage": 1
+      }
+    },
+    "Flag a row": {
+      "updatedBy": [
+        "App"
+      ],
+      "renderMs": 0.4,
+      "components": 30,
+      "rendered": {
+        "VirtualRow": 17,
+        "CallRow": 1,
+        "Fragment": 1,
+        "List": 1,
+        "CallTable": 1,
+        "CallLogPage": 1,
+        "RouteId.Provider": 1,
+        "IsDataRoute.Provider": 1,
+        "Route.Provider": 1,
+        "RenderedRoute": 1,
+        "Routes": 1,
+        "Suspense": 1,
+        "LazyBoundary": 1,
+        "App": 1
+      }
+    },
+    "Type one character": {
+      "updatedBy": [
+        "CallLogPage"
+      ],
+      "renderMs": 4.4,
+      "components": 23,
+      "rendered": {
+        "Toolbar": 1,
+        "StatsPanel": 1,
+        "VirtualRow": 17,
+        "Fragment": 1,
+        "List": 1,
+        "CallTable": 1,
+        "CallLogPage": 1
+      }
+    },
+    "Sort by latency": {
+      "updatedBy": [
+        "CallLogPage"
+      ],
+      "renderMs": 3,
+      "components": 39,
+      "rendered": {
+        "StatsPanel": 1,
+        "VirtualRow": 17,
+        "CallRow": 17,
+        "Fragment": 1,
+        "List": 1,
+        "CallTable": 1,
+        "CallLogPage": 1
+      }
+    },
+    "Clock tick, no user action": {
+      "updatedBy": [
+        "FreshnessLabel"
+      ],
+      "renderMs": 0,
+      "components": 1,
+      "rendered": {
+        "FreshnessLabel": 1
+      }
+    }
+  }
+}
